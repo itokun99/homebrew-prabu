@@ -1,26 +1,26 @@
 class Prabu < Formula
   desc "Bootstrap CLI that installs and configures a ZeroClaw Telegram assistant with OMO Native as its delegated executor"
   homepage "https://github.com/itokun99/prabu"
-  version "1.0.0"
+  version "1.1.0"
   license "CC-BY-NC-4.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/itokun99/prabu/releases/download/v1.0.0/prabu-v1.0.0-darwin-arm64"
-      sha256 "1743823eb8cf2dbd82b7eece803625068b8c01968d12d6a2160972a86cc1cd37"
+      url "https://github.com/itokun99/prabu/releases/download/v1.1.0/prabu-v1.1.0-darwin-arm64"
+      sha256 "6af631db0dda953676710576d3e33f10029e685c8e5ec2201d1f3e444f1749b0"
     else
-      url "https://github.com/itokun99/prabu/releases/download/v1.0.0/prabu-v1.0.0-darwin-amd64"
-      sha256 "ca5ddc5d31aac0131bfbfa6e82b657d095de7b590d0df58aa1b1d5bc9a528c18"
+      url "https://github.com/itokun99/prabu/releases/download/v1.1.0/prabu-v1.1.0-darwin-amd64"
+      sha256 "4bb0c927fa6a38c7383b7cf8ab9ff23fe3ce9993cda9af038eb0a99e8db67375"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? || Hardware::CPU.arm64?
-      url "https://github.com/itokun99/prabu/releases/download/v1.0.0/prabu-v1.0.0-linux-arm64"
-      sha256 "7cda8489e7caecd14442aceb04d1dff35fb2e0bb96aa1135b53f6a6b256fb119"
+      url "https://github.com/itokun99/prabu/releases/download/v1.1.0/prabu-v1.1.0-linux-arm64"
+      sha256 "bfdd76d2ba50bf4fb6117abfe0044a5cd2733b13bc53e19ea735550fbca9d6b7"
     else
-      url "https://github.com/itokun99/prabu/releases/download/v1.0.0/prabu-v1.0.0-linux-amd64"
-      sha256 "156c8c3e5344340f76def54a9b4c348a8e99b25adff78e843559a61498d46e21"
+      url "https://github.com/itokun99/prabu/releases/download/v1.1.0/prabu-v1.1.0-linux-amd64"
+      sha256 "d5a31079a0dababd7114b645f8eb6e525cce47d66b3e2b7b29186622686302b5"
     end
   end
 
@@ -49,6 +49,6 @@ class Prabu < Formula
   end
 
   test do
-    assert_match "prabu dev", shell_output("#{bin}/prabu version")
+    assert_match "prabu v1.1.0", shell_output("#{bin}/prabu version")
   end
 end
