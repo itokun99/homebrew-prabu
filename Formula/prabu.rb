@@ -1,26 +1,26 @@
 class Prabu < Formula
   desc "Bootstrap CLI that installs and configures a ZeroClaw Telegram assistant with OMO Native as its delegated executor"
   homepage "https://github.com/itokun99/prabu"
-  version "1.2.0"
+  version "1.2.1"
   license "CC-BY-NC-4.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/itokun99/prabu/releases/download/v1.2.0/prabu-v1.2.0-darwin-arm64"
-      sha256 "42509711406aedfed4128ca085e85875e0f006c80853789f9c9dabbcf7f01ca3"
+      url "https://github.com/itokun99/prabu/releases/download/v1.2.1/prabu-v1.2.1-darwin-arm64"
+      sha256 "ce679d8985389a82ed1ee75df2eda9f26885ef7be0052f52b91386d80ed4bae7"
     else
-      url "https://github.com/itokun99/prabu/releases/download/v1.2.0/prabu-v1.2.0-darwin-amd64"
-      sha256 "4a45f21fdefcbe31567d0dbf8bcf82eda1187bc6120bc4b55326cb84639d3669"
+      url "https://github.com/itokun99/prabu/releases/download/v1.2.1/prabu-v1.2.1-darwin-amd64"
+      sha256 "2d0b28c3a04ba31656cb9e4d48bb901d317a9a564cf75263e8a3135a9017565d"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? || Hardware::CPU.arm64?
-      url "https://github.com/itokun99/prabu/releases/download/v1.2.0/prabu-v1.2.0-linux-arm64"
-      sha256 "f8d35873519dcc2830e9d59fbb39493aa23fb9a47caf800bf84948a2c5f7f542"
+      url "https://github.com/itokun99/prabu/releases/download/v1.2.1/prabu-v1.2.1-linux-arm64"
+      sha256 "67f4cf50b53318966573a3caabeec0c4bb9590d116d325f626997ed48fd9753a"
     else
-      url "https://github.com/itokun99/prabu/releases/download/v1.2.0/prabu-v1.2.0-linux-amd64"
-      sha256 "2fbe574e91c9d49f318b25215e860fc779d44401269f9998a3e6e2919cd18820"
+      url "https://github.com/itokun99/prabu/releases/download/v1.2.1/prabu-v1.2.1-linux-amd64"
+      sha256 "b275a80d83fe6bc93c80252b42dabf6352495a02e675369e575ddb0eb821e6b0"
     end
   end
 
@@ -49,6 +49,6 @@ class Prabu < Formula
   end
 
   test do
-    assert_match "prabu v1.2.0", shell_output("#{bin}/prabu version")
+    assert_match "prabu v1.2.1", shell_output("#{bin}/prabu version")
   end
 end
